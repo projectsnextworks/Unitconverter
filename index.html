@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Unit Converter</title><!-- TITLE OF THE WEBPAGE -->
+    <link rel="stylesheet" href="style.css"> <!-- LINKING CSS FILE -->
+</head>
+
+<body>
+
+    <!-- ================= TOP NAV BAR START ================= -->
+    <header class="topbar"> <!-- TOP NAVIGATION BAR -->
+        <div class="logo">🔄 Smart Converter</div>
+        <nav>
+            <a href="#" onclick="showPage('home')">Home</a>
+            <a href="#" onclick="event.preventDefault(); showConverterPage();">Converters</a>
+            <a href="#" onclick="showPage('about')">About</a>
+        </nav>
+    </header>
+    <!-- ================= TOP NAV BAR END ================= -->
+
+    <!-- ================= HOME PAGE START ================= -->
+
+    <section id="home" class="page active">
+
+        <div class="hero">
+            <h1>World-Class Unit Converter</h1>
+            <p>Fast • Accurate • User Friendly</p>
+            <button onclick="showConverterPage('length')">
+                Start Converting
+            </button>
+        </div>
+
+        <div class="tool-cards" id="toolCards"></div>
+    </section>
+    <!-- ================= HOME PAGE START ================= -->
+
+
+    <!-- ================= CONVERTER PAGE SETUP START================= -->
+    <section id="converterPage" class="page">
+
+        <div class="converter-layout">
+
+            <aside class="categories" id="categoryList"></aside>
+
+            <main class="panel">
+                <div id="converterCanvas"></div>
+            </main>
+
+        </div>
+
+    </section>
+
+    <!-- ================= CONVERTER PAGE SETUP END ================= -->
+
+    <!-- ================= ABOUT PAGE SETUP START ================= -->
+    <section id="about" class="page">
+        <h2>About</h2>
+        <p>All conversions follow international SI standards.</p>
+    </section>
+    <!-- ================= ABOUT PAGE SETUP START ================= -->
+    <div id="toast" class="toast"></div>
+
+
+    <script src="script.js"></script> <!-- LINKING JAVASCRIPT FILE -->
+</body>
+
+</html>
